@@ -9,8 +9,8 @@
 | --------------- | ------------------------------------------------------------------------------------------------- | ----------------- |
 | 🌐 **프로덕션** | [empick.shop](https://www.empick.shop)                                                            | 실제 서비스       |
 | 📚 **API 문서** | [Swagger UI](http://vpc2-backend-alb-1656085190.ap-northeast-2.elb.amazonaws.com/swagger-ui.html) | REST API 명세서   |
-| 🗃️ **ERD**      | [ERD Cloud](https://www.erdcloud.com/d/FMTGw9LgJt79PZGRj)                                         | 데이터베이스 설계 |
-| 🎨 **디자인**   | [Figma](https://www.figma.com/design/nKDYy0NToAKWlKM0cea5JG/emPick?m=auto&t=badIvgqHzDMDS2vM-6)   | UI/UX 설계        |
+| 🗃️ **ERD**      | [ERD Cloud](https://www.erdcloud.com/d/Xusx7yHi7SCKMDSNK)                                         | 데이터베이스 설계 |
+| 🎨 **디자인**   | [Figma](https://www.figma.com/design/nKDYy0NToAKWlKM0cea5JG/emPick?node-id=1483-52589)   | UI/UX 설계        |
 
 ---
 
